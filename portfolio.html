@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tayyab Kazi Portfolio</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #0b1220;
+      color: #e5e7eb;
+      line-height: 1.5;
+    }
+    .topbar {
+      background-color: #0f172a;
+      border-bottom: 1px solid #1e293b;
+      padding: 14px 28px;
+      font-weight: bold;
+      font-size: 16px;
+    }
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+    .profile-card {
+      background-color: #152238;
+      border: 1px solid #233554;
+      border-radius: 12px;
+      padding: 26px 28px;
+      margin-bottom: 44px;
+    }
+    .profile-card h1 { font-size: 28px; color: #ffffff; margin-bottom: 4px; }
+    .role { color: #cbd5e1; font-size: 14px; margin-bottom: 8px; }
+    .bio { color: #94a3b8; font-size: 14px; margin-bottom: 12px; max-width: 720px; }
+    .live-link { font-size: 14px; color: #94a3b8; margin-bottom: 18px; }
+    .live-link a { color: #38bdf8; text-decoration: none; }
+    .btn-group { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 10px; }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: bold;
+      padding: 9px 16px;
+      border-radius: 6px;
+      background-color: #1d9bf0;
+      color: #ffffff;
+    }
+    .btn-secondary {
+      background-color: #1e293b;
+      color: #e2e8f0;
+      border: 1px solid #334155;
+    }
+    h2 { font-size: 22px; color: #ffffff; margin-bottom: 18px; }
+    .projects-list { display: flex; flex-direction: column; gap: 16px; margin-bottom: 44px; }
+    .project-card {
+      background-color: #152238;
+      border: 1px solid #233554;
+      border-left: 4px solid #1d9bf0;
+      border-radius: 8px;
+      padding: 18px 22px;
+    }
+    .project-card h3 { font-size: 18px; color: #ffffff; margin-bottom: 4px; }
+    .project-card p { font-size: 14px; color: #cbd5e1; margin-bottom: 8px; }
+    .project-card a { color: #38bdf8; text-decoration: none; font-size: 14px; font-weight: bold; }
+    .links-group { display: flex; gap: 16px; flex-wrap: wrap; }
+    .contact-card {
+      background-color: #152238;
+      border: 1px solid #233554;
+      border-radius: 10px;
+      padding: 20px 22px;
+      font-size: 14px;
+      color: #cbd5e1;
+    }
+    .contact-card p { margin-bottom: 8px; }
+    .contact-card p:last-child { margin-bottom: 0; }
+    .contact-card a { color: #38bdf8; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header class="topbar">Tayyab Kazi Portfolio</header>
+  <main class="container">
+    <section class="profile-card">
+      <h1>Tayyab Kazi</h1>
+      <p class="role">Web Developer &amp; Student | HTML, CSS, JavaScript, PHP &amp; MySQL</p>
+      <p class="bio">
+        Building practical web apps, dashboards, and local PHP/MySQL projects in XAMPP.
+      </p>
+      <p class="live-link">
+        Main Hub: <a href="https://tayyebkazi336-prog.github.io/tayyab-kazi-portfolio/" target="_blank" rel="noopener">tayyebkazi336-prog.github.io/tayyab-kazi-portfolio</a>
+      </p>
+      <div class="btn-group">
+        <a href="#projects" class="btn">Projects</a>
+        <a href="#contact" class="btn btn-secondary">Contact</a>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Featured Projects</h2>
+      <div class="projects-list">
+        <article class="project-card">
+          <h3>Main Portfolio Hub</h3>
+          <p>Central repository &amp; showcase hub for all portfolio projects.</p>
+          <a href="https://tayyebkazi336-prog.github.io/tayyab-kazi-portfolio/" target="_blank" rel="noopener">Live Website &rarr;</a>
+        </article>
+        <article class="project-card">
+          <h3>VaxCare Vaccination System (Black &amp; Red)</h3>
+          <p>Hospital reception, child booking, schedule table &amp; login.</p>
+          <a href="https://tayyebkazi336-prog.github.io/tayyab-kazi-portfolio/vaxcare.html" target="_blank" rel="noopener">Live Demo &rarr;</a>
+        </article>
+        <article class="project-card">
+          <h3>Suzuki Cars Showcase</h3>
+          <p>Interactive model catalog with search and category filters.</p>
+          <a href="https://tayyebkazi336-prog.github.io/tayyab-kazi-portfolio/car.html" target="_blank" rel="noopener">Live Demo &rarr;</a>
+        </article>
+        <article class="project-card">
+          <h3>Siemens MAG 8000 Water Meter</h3>
+          <p>1", 2", 3" water meters showcase and billing calculator.</p>
+          <a href="https://tayyebkazi336-prog.github.io/tayyab-kazi-portfolio/water-meter.html" target="_blank" rel="noopener">Live Demo &rarr;</a>
+        </article>
+        <article class="project-card">
+          <h3>Dollar &amp; Mercury Stationery Store</h3>
+          <p>Filterable stationery catalog with cart counter.</p>
+          <a href="https://tayyebkazi336-prog.github.io/tayyab-kazi-portfolio/stationery.html" target="_blank" rel="noopener">Live Demo &rarr;</a>
+        </article>
+        <article class="project-card">
+          <h3>Blush &amp; Bloom (Rose Parlour)</h3>
+          <p>Beauty salon services, pricing, and booking form.</p>
+          <a href="https://tayyebkazi336-prog.github.io/tayyab-kazi-portfolio/blush-bloom.html" target="_blank" rel="noopener">Live Demo &rarr;</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="contact-card">
+        <p>Phone: <a href="tel:03306156781">03306156781</a></p>
+        <p>Email: <a href="mailto:tayyabkazi336@gmail.com">tayyabkazi336@gmail.com</a></p>
+        <p>Main Hub: <a href="https://tayyebkazi336-prog.github.io/tayyab-kazi-portfolio/" target="_blank" rel="noopener">tayyebkazi336-prog.github.io/tayyab-kazi-portfolio/</a></p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
